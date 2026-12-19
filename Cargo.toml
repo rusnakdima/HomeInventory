@@ -1,0 +1,14 @@
+[package]
+name = "homeinventory"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+# Dioxus is the only GUI backend. The crate is a thin shell: it boots the
+# bundle; all app logic/content is data in schemas_db/homeinventory.
+default = ["dioxus-shell"]
+dioxus-shell = ["forge/dioxus-shell"]
+web-server = ["forge/web-server"]
+
+[dependencies]
+forge = { path = "../forge" }
