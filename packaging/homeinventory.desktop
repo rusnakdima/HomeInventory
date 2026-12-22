@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Home Inventory
+Comment=Know what is in the house, where it is and what needs using next
+Exec=homeinventory
+Icon=homeinventory
+Terminal=false
+Categories=Utility;
