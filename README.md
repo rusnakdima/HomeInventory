@@ -3,8 +3,7 @@
 Know what is in the house, where it is and what needs using next - with shared
 households and expiry reminders.
 
-Bundle id: `com.tcs.homeinventory` · Platforms: desktop (Linux, macOS, Windows)
-and an optional server-rendered web mode.
+Bundle id: `com.tcs.homeinventory` · Default platforms: Linux, Windows, Android (macOS opt-in) · Optional web mode · **0.1.6 candidate** (`forge@d3094dc2`, `forge-ci@28e9b4c`)
 
 HomeInventory requires sign-in. Forge reads versioned screens, models and
 workflows from the Schemas database through `nosql_orm`.

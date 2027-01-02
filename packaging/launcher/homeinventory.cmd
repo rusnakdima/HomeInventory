@@ -20,10 +20,7 @@ if exist "%SHARE%\hub.env" (
 )
 
 rem A content-free package (content_mode: hub) pulls its tree on first run.
-if not exist "%SHARE%\schemas_db\homeinventory\manifest.json" (
-  "%~dp0homeinventory.exe" %*
-  exit /b %errorlevel%
-)
+if not exist "%SHARE%\schemas_db\homeinventory\manifest.json" goto launch
 
 set "VERSION=unknown"
 if exist "%SHARE%\content-version" set /p VERSION=<"%SHARE%\content-version"
@@ -32,6 +29,7 @@ if exist "%APP_DATA%\content-version" set /p CURRENT=<"%APP_DATA%\content-versio
 
 if not "%VERSION%"=="%CURRENT%" call :seed
 
+:launch
 "%~dp0homeinventory.exe" %*
 exit /b %errorlevel%
 

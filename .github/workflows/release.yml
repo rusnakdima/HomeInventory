@@ -36,7 +36,7 @@ jobs:
   release:
     if: github.repository == 'TechCraft-Solutions/HomeInventory'
     name: Release
-    uses: TechCraft-Solutions/forge-ci/.github/workflows/app-release.yml@40cf37b492059b38abed8bb3fc19cc6c26893e3c
+    uses: TechCraft-Solutions/forge-ci/.github/workflows/app-release.yml@28e9b4c2c50f969f79d58bfce33e336f049bbbfc
     with:
       app_name: HomeInventory
       app_slug: homeinventory
@@ -46,14 +46,14 @@ jobs:
       platforms: ${{ inputs.platforms || 'linux,windows,android' }}
       content_mode: hub
       forge_ref: >-
-        ${{ contains(fromJSON('["master","v0.1.6"]'), inputs.tag || github.ref_name) && 'ff8f61193bce1b0dbafa3fa8c1d9682187572c7c' ||
+        ${{ contains(fromJSON('["master","v0.1.6"]'), inputs.tag || github.ref_name) && 'd3094dc23d7b2a8548dd87bc4821c14e018d0264' ||
         ((inputs.tag || github.ref_name) == 'v0.1.2' || (inputs.tag || github.ref_name) == 'v0.1.3') && 'cfaad00ecce6f46ae73bfe574c7d99d390b31221' ||
         (inputs.tag || github.ref_name) == 'v0.1.4' && '17855aa22535895b2e96de183d4127942a62ce5d' ||
         (inputs.tag || github.ref_name) == 'v0.1.5' && '507665f10f55186b72f9b690655039250f629c2b' ||
         contains(fromJSON('["v0.1.0","v0.1.1"]'), inputs.tag || github.ref_name) && '8c7af31b481107f3014da5ca06dcd5c492c2ebd2' ||
         '' }}
       nosql_ref: >-
-        ${{ contains(fromJSON('["master","v0.1.6"]'), inputs.tag || github.ref_name) && '7135d3061d9b6247b5912e8558f8dbb9ccb908fe' ||
+        ${{ contains(fromJSON('["master","v0.1.6"]'), inputs.tag || github.ref_name) && '151eba67c9e7643721bba2d93efbf58294a39cd1' ||
         contains(fromJSON('["v0.1.0","v0.1.1"]'), inputs.tag || github.ref_name) && '8693a54a268cb20b8b33b4b60bd7fc860dcc5e92' ||
         contains(fromJSON('["v0.1.2","v0.1.3","v0.1.4","v0.1.5"]'), inputs.tag || github.ref_name) && 'ee17e1e169dbb97fcb0af48d2f06d3370c18b02e' ||
         '' }}

@@ -2,8 +2,10 @@
 
 All notable changes to HomeInventory are documented here.
 
-## [Unreleased]
+## [Unreleased] – 0.1.6 candidate
 
+- Aligned `.github/workflows/release.yml` and `ci/pinned-refs.env` to `forge@d3094dc2`, `nosql_orm@151eba67` and `forge-ci@28e9b4c` (preserving `v0.1.0`–`v0.1.5` pins).
+- Fixed `packaging/launcher/homeinventory.cmd` so hub-mode executable failures propagate instead of returning `0`.
 - Manage members, nicknames and permissions from Households. Pending invitations appear above the member list.
 - Keep refresh and sync buttons compact on narrow toolbars. Highlight the active list or card view.
 - Restore applied inventory filters and calculate low stock when creating or adjusting personal items.
